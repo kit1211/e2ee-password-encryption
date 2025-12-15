@@ -1,0 +1,14 @@
+{
+  "name": "scbanywhere",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/jssha": "^3.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "jssha": "^3.3.1"
+  }
+}
